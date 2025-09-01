@@ -1,0 +1,70 @@
+.topic-discussion-container {
+    max-width: 100%;
+    margin: 40px auto;
+    background: #fff;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+    padding: 24px;
+}
+
+.topic-form {
+    display: flex;
+    gap: 12px;
+    margin-bottom: 24px;
+}
+
+.topic-form input[type="text"] {
+    flex: 2;
+    padding: 8px;
+    border-radius: 4px;
+    border: 1px solid #ccc;
+}
+
+.topic-form input[type="number"] {
+    width: 80px;
+    padding: 8px;
+    border-radius: 4px;
+    border: 1px solid #ccc;
+}
+
+.topic-form button {
+    padding: 8px 16px;
+    border-radius: 4px;
+    border: none;
+    background: #0078d4;
+    color: #fff;
+    cursor: pointer;
+}
+
+.discussion-area {
+    background: #f7f7f7;
+    border-radius: 6px;
+    padding: 16px;
+    min-height: 120px;
+}
+
+.message {
+    margin-bottom: 12px;
+    display: flex;
+    align-items: flex-start;
+}
+
+.message .speaker {
+    font-weight: bold;
+    margin-right: 8px;
+}
+
+.message.perplexity .speaker {
+    color: #0078d4;
+}
+
+.message.mistral .speaker {
+    color: #e67e22;
+}
+
+.message .text {
+    background: #eaeaea;
+    border-radius: 4px;
+    padding: 6px 12px;
+    display: inline-block;
+}
